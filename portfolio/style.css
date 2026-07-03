@@ -1,0 +1,95 @@
+main{
+    max-width:1000px;
+    margin:auto;
+    padding:30px;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    line-height:1.6;
+}
+
+header{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#555;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    margin-right:15px;
+    text-decoration:none;
+}
+
+main{
+    padding:20px;
+}
+
+section,article{
+    margin-bottom:20px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    max-width:500px;
+}
+
+input,
+textarea{
+    margin-bottom:15px;
+    padding:10px;
+}
+
+button{
+    padding:10px;
+    cursor:pointer;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#333;
+    color:white;
+}
+nav ul{
+    display:flex;
+    list-style:none;
+    justify-content:center;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#4CAF50;
+}
+
+section ul{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    list-style:none;
+}
+
+section ul li{
+    background:#4CAF50;
+    color:white;
+    padding:10px 15px;
+    border-radius:20px;
+}
